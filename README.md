@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello 👋 and Sawasdee Krub 🙏
 
 <!--
 **LinkZippy/LinkZippy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# About Me
+I am from Chiang Mai, Thailand and I am currently a sophomore at Dartmouth College. I am planning to study Mathematics and Quantitative Socical Science, with a minor in Asian Studies. My interests center around using data science to address sociopolitical challenges.
+
+In my free time, I enjoy photography, playing indie video games and volleyball, watching soccer and tennis, collecting Magic: The Gathering cards, and trying new foods.
+
+# Contact Me
+Personal email: pattapol2006@gmail.com
+University email: pattapol.sirimangklanurak.28@dartmouth.edu
