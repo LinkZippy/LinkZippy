@@ -15,10 +15,11 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # About Me
-I am from Chiang Mai, Thailand and I am currently a sophomore at Dartmouth College. I am planning to study Mathematics and Quantitative Socical Science, with a minor in Asian Studies. My interests center around using data science to address sociopolitical challenges.
+I am from Chiang Mai, Thailand and I am currently a junior at Dartmouth College and I am studying Applied Mathematics and Quantitative Socical Science.
 
 In my free time, I enjoy photography, playing indie video games and volleyball, watching soccer and tennis, collecting Magic: The Gathering cards, and trying new foods.
 
 # Contact Me
+Website: [here!](https://portfolio-website-pi-five-51.vercel.app/)
 Personal email: pattapol2006@gmail.com
 University email: pattapol.sirimangklanurak.28@dartmouth.edu
